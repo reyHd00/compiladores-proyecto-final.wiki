@@ -1,0 +1,4 @@
+## Se requiere de las librerías JFlex, Java Cup y rsyntazTextArea, para lograr ejecutar de manera exitosa un analizador léxico semántico en java. 
+¿Por qué las utilizo?
+Re: Se requiere de los archivos de estas librerías porque principalmente facilitan la programación de las secuencias y la lógica que se requiere para evaluar los caracteres que se utilizan en el panel de entrada, ya que es necesario de varias herramientas para lograr que evaluar las expresiones que hay en un lenguaje de verdad.
+-Para JFlex se necesita evaluar el lexema de las cadenas de caracteres y Java Cup en la parte semántica de un compilador, mientras que rsyntaxtextarea es para dar diseño a la interfaz del panel de entrada y poder simulador un GUI de IDE como el de java. 
